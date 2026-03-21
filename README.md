@@ -1,2 +1,3 @@
-# pro-recommendation-engine-xzjm
-A repository to test GitHub automation for issue management
+# Pro Recommendation Engine Xzjm
+
+A repository to test GitHub automation for issue management.
